@@ -1,0 +1,72 @@
+                                          JS EMPTY ARRAY MAP METHOD
+ 
+map() method & Empty Array is usd when hum kisi empty array ya existing empty array mein data fill krna or transform krna ho.
+
+
+i) map() method: Its an array method jo every element pr ek function execute krta h and new new array return
+                 krta h without changing earlier array.
+
+ii) "Empty Array + map()":  when we have empty array like []  (map Method doesn't work)
+ 
+iii) Empty array ke sath data kaise bnate h :
+
+   WAY1 : Using For Loop for inserting values 
+          const myArray = [];
+          for (let i = 1; i<=3; i ++){
+                 myArray.push(i*10);
+          }
+          console.log(myArray);                 | O/P => [10,20,30]
+   
+   WAY2: Using Array.from():
+   
+     * When we generate the size of array for inserting values
+       
+       const myArray = Array.from({length:3},function(v,index)){
+               return(index+1)*10;
+       });
+       console.log(myArray);                 | O/P => [10,20,30]
+
+
+                                        JAVASCRIPT TEMPLATE LITERALS
+
+Strings ko likhna and manage krne ka ek modern approach. 
+
+To define them we use backstricks(`)
+ 
+Features: 
+ String Interpolation 
+  
+                                         
+                                      JAVASCRIPT MATH METHOD
+
+for mathematical operations 
+
+i) Rounding off MEthods:
+
+* Math.round(x): console.log(Math.round(4.7));         O/P => 5
+                 console.log(Math.round(4.2));         O/P => 4
+                         
+* Math.ceil(x) :  Ye number ko hmesha nexgt integer pr round off krta h , even if its small integer.
+                  console.log(Math.ceil(4.1));          O/P => 5
+                  console.log(Math.ceil(7.3));          O/P => 8
+
+* Math.random(): (random number generate krta h ) 
+                 Ye method 0 se lekr 1 ke beech mein ek random decimal number generate krta h (ex : 0.2383)
+                   
+                  let randomNum= Math.random();
+                  console.log(randomNum);                             O/P => 0.75342
+            
+                for generating a number from 0 to 9 ;
+                  
+                  function getRandomNo(){
+                         return Math.floor(Math.random()*10);
+                  } 
+                  console.log(getRandomNo());
+               
+                for generating from (1to 10) => return Math.floor(Math.random()*10)+1;
+
+ 
+                                      JAVASCRIPT DATE METHOD
+
+it starts default from 1970s
+ SYNTAX : const date = new Date (2020,0,1,9)                O/P => 9th January 2020
