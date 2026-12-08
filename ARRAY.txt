@@ -1,0 +1,75 @@
+                                            ARRAY
+
+Array contains a single variable jiske inside we can store multiple values(numbers, strings, Booleans or objects)
+Array data type = objects.
+
+
+SYNTAX : Arrays ko [] square brackets ke inside create kiya jata h  and values are separated by commas,
+        Eg: let fruits = [ "apple", "Mango", 100 , true];
+
+Array's position is in Index.
+
+indexing starts from 0.
+
+UPDATING ARRAY's VALUE :
+
+we can update array's element by using its index number.
+
+                                         'Type of ' :
+ Array pr 'type of' operator use krne pr it returns "object".
+
+                                       ARRAY Methods:
+ 
+   push()   : array ke last mein new element is added.
+   pop()    : array ke last element is deleted.
+   unshift(): array ke starting mein element is added.
+   shift()  : array ke starting wale element is removed.
+
+                           Adding/Deleting from the middle of Array:
+ 
+   If we want to remove any element from specified index or to add something in middle, then we use
+   splice().
+   SYNTAX: array.splice(startIndex,deleteCOunt,item1,item2,....).
+
+
+                                   JS ARRAY METHODS
+
+i) .tostring() => converts the array into string :
+ 
+    const myArr1 = ['one','two',55,true,{one:"one",two:"two"}];
+    const val = myArr1.tostring();
+    console.log(val);                                             | O/P => one,two,55,true,[object,object]
+
+ii) to gather object info => JSON>stringfy("array name")
+ 
+    const myArr1 = ['one','two',55,true,{one:"one",two:"two"}];
+    val = JSON.stringfy(myArr1);                                  | O/P =>  one,two,55,true,[object,object]
+
+ 
+    val = JSON.parse(val);
+    console.log(val);
+
+
+                                   .join() Method
+ 
+JS mein join() method ka use kisi array ke all element ko add krke ek simple string create krne ke liye.
+ismein bracket ke inside ek separator use krte h in between of elements.
+
+EG: const fruits= [ 'Apple', ' Banana' , 'Mango'];
+    let results = fruits.join();
+    console.log(results)                          | O/P => "Apple,Banana,Mango" (String)
+
+
+
+                              LAST INDEX OF () METHOD :
+ kisi element (value) ke last index find krne ke liye its used.
+
+if ek array mein  multiple times same value repeat hoti h, toh ye method waha se start krega jaahan voh last mein aayi ho and it returns its index.
+If value is not find then it returns 1.
+
+SYNTAX: array.lastIndexof(Search Element);
+
+                                     SORT() METHODS
+
+Used for sorting (Arranging) elements in an array.
+By default : sort() sorts the elements in alphabetical order.
